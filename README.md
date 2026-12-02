@@ -1,15 +1,15 @@
 # OfferReady skills
 
-A Claude Code plugin for working on a resume with the same rules as the [OfferReady](https://offerready.github.io/offerready/) web app.
+A Claude Code plugin that works on your resume with the same rules as the [OfferReady](https://offerready.github.io/offerready/) web app. Same grader, same scores, from inside your terminal.
 
 | Skill | What it does |
 |---|---|
-| `review-resume` | Grades a JSON Resume (professionalism, personality, hirability, LARP) and explains the biggest fixes. |
-| `rewrite-bullets` | Rewrites bullets as verb + result + method without inventing numbers, and asks for missing metrics. |
-| `tailor-resume` | Matches a resume against a job description and reorders, trims and rewords honestly. |
-| `port-resume` | Converts a PDF, Word, Markdown or plain-text resume into JSON Resume. |
+| `review-resume` | Grades a JSON Resume for professionalism, personality, hirability and LARP, then walks through the biggest fixes. |
+| `rewrite-bullets` | Rewrites bullets as verb, result, method. It never makes up a number. If a metric is missing, it asks you. |
+| `tailor-resume` | Holds your resume up against a job description, then reorders, trims and rewords. It won't claim skills you don't have. |
+| `port-resume` | Turns a PDF, Word, Markdown or plain-text resume into JSON Resume. |
 
-Everything runs on your machine. The grader is a single Node script (`scripts/grade.mjs`, Node 18+) built from the web app's code, so scores match. It grades the JSON only; for ATS layout checks on the PDF, use the web app.
+The grader is one Node script, `scripts/grade.mjs` (Node 18+), built from the web app's code. It runs locally and sends nothing anywhere. It only reads the JSON, so for layout checks on the PDF itself (columns, scanned pages, text in the header) use the web app.
 
 ## Install
 
@@ -18,9 +18,9 @@ Everything runs on your machine. The grader is a single Node script (`scripts/gr
 /plugin install offerready@offerready
 ```
 
-Then ask Claude things like "review my resume.json for the UK", "convert resume.pdf to JSON Resume" or "tailor my resume to this job: <link>".
+Then just ask: "review my resume.json for the UK", "convert resume.pdf to JSON Resume", "tailor my resume to this job: <link>".
 
-## Run the grader directly
+## Run the grader yourself
 
 ```bash
 node scripts/grade.mjs resume.json --region uk --type cv
@@ -29,11 +29,15 @@ node scripts/grade.mjs resume.json --json
 
 ## Updating
 
-`scripts/grade.mjs` and `references/grading-rules.md` and `references/regions.md` are generated from the web app repo:
+Don't edit `scripts/grade.mjs`, `references/grading-rules.md` or `references/regions.md` by hand. They're generated from the web app repo:
 
 ```bash
 cd ../offerready && bun scripts/build-plugin.ts ../skills
 ```
+
+## Activity
+
+![Alt](https://repobeats.axiom.co/api/embed/6733e83c232a765f091c2d463bda126fabe89454.svg "Repobeats analytics image")
 
 ## License
 
