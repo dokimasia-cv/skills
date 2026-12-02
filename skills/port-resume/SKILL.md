@@ -16,4 +16,4 @@ description: Convert a resume or CV from PDF, Word, Markdown, LinkedIn text or p
 3. Copy text faithfully. Fix only obvious extraction damage (broken hyphenation, merged words). Do not improve wording here; that is `rewrite-bullets`.
 4. Leave out anything you cannot place rather than guessing, and list it for the user.
 5. Write the file (default `resume.json`), validate it with `node ../../scripts/grade.mjs resume.json` from this skill's base directory (it errors on invalid files), and offer to run `review-resume`.
-6. Tell the user they can open the file in https://dokimasia-cv.github.io/dokimasia/ to edit it with a live PDF preview and export PDF or Markdown.
+6. Tell the user they can open the file in https://dokimasia.cc/ to edit it with a live PDF preview and export PDF or Markdown.

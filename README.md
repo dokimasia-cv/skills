@@ -1,6 +1,6 @@
 # Dokimasia skills
 
-A Claude Code plugin that works on your resume with the same rules as the [Dokimasia](https://dokimasia-cv.github.io/dokimasia/) web app. Same grader, same scores, from inside your terminal.
+A Claude Code plugin that works on your resume with the same rules as the [Dokimasia](https://dokimasia.cc/) web app. Same grader, same scores, from inside your terminal.
 
 | Skill | What it does |
 |---|---|
