@@ -37,7 +37,7 @@ cd ../dokimasia && bun scripts/build-plugin.ts ../skills
 
 ## Activity
 
-![Alt](https://repobeats.axiom.co/api/embed/6733e83c232a765f091c2d463bda126fabe89454.svg "Repobeats analytics image")
+![Alt](https://repobeats.axiom.co/api/embed/a4530c4d903c37652621c1c0c37c3ac5de3f0720.svg "Repobeats analytics image")
 
 ## License
 
