@@ -1,0 +1,16 @@
+{
+  "name": "offerready",
+  "owner": {
+    "name": "OfferReady"
+  },
+  "metadata": {
+    "description": "Claude Code skills for reviewing, tailoring and rewriting resumes with the OfferReady rules."
+  },
+  "plugins": [
+    {
+      "name": "offerready",
+      "source": "./",
+      "description": "Review, tailor and rewrite JSON Resumes with the OfferReady grading rules."
+    }
+  ]
+}

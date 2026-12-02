@@ -1,0 +1,9 @@
+{
+  "name": "offerready",
+  "version": "0.1.0",
+  "description": "Review, tailor and rewrite JSON Resumes with the same rules as the OfferReady web app. Runs locally; nothing is sent anywhere.",
+  "author": { "name": "OfferReady" },
+  "license": "MIT",
+  "repository": "https://github.com/offerready/skills",
+  "homepage": "https://offerready.github.io/offerready/"
+}
