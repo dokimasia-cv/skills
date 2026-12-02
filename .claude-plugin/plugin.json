@@ -1,9 +1,9 @@
 {
-  "name": "offerready",
-  "version": "0.1.0",
-  "description": "Review, tailor and rewrite JSON Resumes with the same rules as the OfferReady web app. Runs locally; nothing is sent anywhere.",
-  "author": { "name": "OfferReady" },
+  "name": "dokimasia",
+  "version": "0.2.0",
+  "description": "Review, tailor and rewrite JSON Resumes with the same rules as the Dokimasia web app. Runs locally; nothing is sent anywhere.",
+  "author": { "name": "Dokimasia" },
   "license": "MIT",
-  "repository": "https://github.com/offerready/skills",
-  "homepage": "https://offerready.github.io/offerready/"
+  "repository": "https://github.com/dokimasia-cv/skills",
+  "homepage": "https://dokimasia-cv.github.io/dokimasia/"
 }

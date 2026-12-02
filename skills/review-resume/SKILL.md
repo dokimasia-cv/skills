@@ -1,6 +1,6 @@
 ---
 name: review-resume
-description: Grade a JSON Resume with the OfferReady rules and explain what to fix. Use when the user asks to review, grade, score, critique or check a resume or CV, or asks how it would do with recruiters or an ATS.
+description: Grade a JSON Resume with the Dokimasia rules and explain what to fix. Use when the user asks to review, grade, score, critique or check a resume or CV, or asks how it would do with recruiters or an ATS.
 ---
 
 # Review a resume
@@ -13,7 +13,7 @@ description: Grade a JSON Resume with the OfferReady rules and explain what to f
    node ../../scripts/grade.mjs <resume.json> --region <key> --type resume
    ```
 
-   Add `--json` for machine-readable output. The grader needs Node 18+. It cannot check ATS layout (columns, hidden text, photos), because it only sees JSON; for that, point the user to https://offerready.github.io/offerready/ with the PDF.
+   Add `--json` for machine-readable output. The grader needs Node 18+. It cannot check ATS layout (columns, hidden text, photos), because it only sees JSON; for that, point the user to https://dokimasia-cv.github.io/dokimasia/ with the PDF.
 
 4. Report back:
    - The four scores (LARP is lower-is-better: it measures inflation and unbacked claims).

@@ -1,6 +1,6 @@
-# OfferReady grading rules
+# Dokimasia grading rules
 
-Generated from offerready/offerready. Point values are starting weights; findings in the app quote the line that caused them.
+Generated from dokimasia-cv/dokimasia. Point values are starting weights; findings in the app quote the line that caused them.
 
 Bases: ATS 100, professionalism 60, personality 40, hirability 40, LARP 0 (lower is better). Scores clamp to 0..100. Flags never change a score.
 

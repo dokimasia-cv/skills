@@ -1,6 +1,6 @@
-# OfferReady skills
+# Dokimasia skills
 
-A Claude Code plugin that works on your resume with the same rules as the [OfferReady](https://offerready.github.io/offerready/) web app. Same grader, same scores, from inside your terminal.
+A Claude Code plugin that works on your resume with the same rules as the [Dokimasia](https://dokimasia-cv.github.io/dokimasia/) web app. Same grader, same scores, from inside your terminal.
 
 | Skill | What it does |
 |---|---|
@@ -14,8 +14,8 @@ The grader is one Node script, `scripts/grade.mjs` (Node 18+), built from the we
 ## Install
 
 ```
-/plugin marketplace add offerready/skills
-/plugin install offerready@offerready
+/plugin marketplace add dokimasia-cv/skills
+/plugin install dokimasia@dokimasia
 ```
 
 Then just ask: "review my resume.json for the UK", "convert resume.pdf to JSON Resume", "tailor my resume to this job: <link>".
@@ -32,7 +32,7 @@ node scripts/grade.mjs resume.json --json
 Don't edit `scripts/grade.mjs`, `references/grading-rules.md` or `references/regions.md` by hand. They're generated from the web app repo:
 
 ```bash
-cd ../offerready && bun scripts/build-plugin.ts ../skills
+cd ../dokimasia && bun scripts/build-plugin.ts ../skills
 ```
 
 ## Activity

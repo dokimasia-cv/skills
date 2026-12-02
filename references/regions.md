@@ -1,6 +1,6 @@
 # Regions
 
-Generated from offerready/offerready.
+Generated from dokimasia-cv/dokimasia.
 
 | key | region | term | photo (resume / cv) | personal data hurts | pages (early / experienced / cv) | dates | spelling |
 |---|---|---|---|---|---|---|---|

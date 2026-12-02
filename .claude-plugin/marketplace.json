@@ -1,16 +1,16 @@
 {
-  "name": "offerready",
+  "name": "dokimasia",
   "owner": {
-    "name": "OfferReady"
+    "name": "Dokimasia"
   },
   "metadata": {
-    "description": "Claude Code skills for reviewing, tailoring and rewriting resumes with the OfferReady rules."
+    "description": "Claude Code skills for reviewing, tailoring and rewriting resumes with the Dokimasia rules."
   },
   "plugins": [
     {
-      "name": "offerready",
+      "name": "dokimasia",
       "source": "./",
-      "description": "Review, tailor and rewrite JSON Resumes with the OfferReady grading rules."
+      "description": "Review, tailor and rewrite JSON Resumes with the Dokimasia grading rules."
     }
   ]
 }

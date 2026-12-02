@@ -16,6 +16,6 @@ description: Tailor a JSON Resume to a specific job description by reordering, e
    - Rewrite a few bullets to use the posting's wording **only where the experience is real** (use the `rewrite-bullets` rules).
    - Adjust `basics.label` toward the role title if it is honest.
    - Trim skills and bullets that are irrelevant to this role to keep length in check.
-   - Add the posting's key terms to `meta.offerready.emphasis` if the user wants them bold.
+   - Add the posting's key terms to `meta.dokimasia.emphasis` if the user wants them bold.
 5. Never add a skill, tool or responsibility the person does not have. If a required skill is missing, say so plainly and suggest how they could address it (a project, a course, a cover-letter line).
 6. Save the tailored version as a new file (for example `resume-<company>.json`) unless the user asks to overwrite, then offer to run `review-resume` on it.
