@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Manifests parse
+        run: |
+          for f in .claude-plugin/*.json; do node -e "JSON.parse(require('fs').readFileSync('$f', 'utf8'))" && echo "ok $f"; done
+      - name: Every skill has a name and description
+        run: |
+          for f in skills/*/SKILL.md; do grep -q '^name: ' "$f" && grep -q '^description: ' "$f" || { echo "missing frontmatter in $f"; exit 1; }; done
+      - name: Grader runs on a made-up resume
+        run: |
+          node --check scripts/grade.mjs
+          cat > /tmp/resume.json <<'JSON'
+          {"basics":{"name":"Test Person","email":"test@example.com"},"work":[{"name":"Acme","position":"Engineer","startDate":"2022-01","endDate":"2024-01","highlights":["Cut build time 40% by caching dependencies"]}]}
+          JSON
+          node scripts/grade.mjs /tmp/resume.json --json > /tmp/out.json
+          node -e "const r = JSON.parse(require('fs').readFileSync('/tmp/out.json', 'utf8')); if (typeof r !== 'object') process.exit(1)"
