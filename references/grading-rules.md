@@ -55,6 +55,10 @@ Bases: ATS 100, professionalism 60, personality 40, hirability 40, LARP 0 (lower
 - **Job titles capitalised alike** (`title-case`): 'Software Engineer' in one entry and 'software engineer' in the next looks unedited. Titles are scanned first, so the slip is seen. Points: title-case -2. Source: Ladders eye-tracking (2018).
 - **Locations written alike** (`location-format`): 'Austin, TX' beside 'Seattle, Washington' or a bare 'Boston' is a small slip that a careful reader counts. Points: location-format -1. Source: Research: Static Text Heuristics.
 - **Plain characters** (`odd-chars`): Zero-width characters, ligatures and icon glyphs come along when text is copied from a PDF or a design tool. They break search and keyword matching. Points: odd-chars -1. Source: Research: ATS Internals.
+- **Certs still current** (`cert-expired`): Many certs lapse unless renewed (CompTIA and ISC2 every 3 years, AWS every 3, GitHub every 2). A lapsed cert listed as held reads as careless or misleading, and a posting that requires it is not met. Points: cert-expired -2, cert-expired-cap -4. Source: Research: Certifications.
+- **Certs name the issuer and date** (`cert-undated`): A reader checks a cert by issuer and year, and a date shows whether it is current. Without them a cert is hard to believe. Points: cert-undated -1, cert-undated-cap -3. Source: Research: Certifications.
+- **Certs in progress have a date** (`cert-in-progress`): "In progress" with no exam date can mean years away. A target month tells the reader it is real. Points: cert-in-progress -1. Source: Research: Certifications.
+- **Required certs near the top** (`cert-buried`): Early in a career a licence or required cert is often the strongest thing on the page, and postings that require one are screened for it first. Points: cert-buried 0. Source: Deming et al. (2016).
 
 ## flag
 

@@ -30,3 +30,11 @@ jobs:
           JSON
           node scripts/grade.mjs /tmp/resume.json --json > /tmp/out.json
           node -e "const r = JSON.parse(require('fs').readFileSync('/tmp/out.json', 'utf8')); if (typeof r !== 'object') process.exit(1)"
+          printf 'Backend Engineer\nRequirements:\n- TypeScript, PostgreSQL\n' > /tmp/job.txt
+          node scripts/grade.mjs match /tmp/resume.json --job /tmp/job.txt --company Acme
+          node scripts/grade.mjs letter /tmp/resume.json --job /tmp/job.txt --company Acme --draft > /tmp/letter.txt
+          node scripts/grade.mjs letter /tmp/resume.json --job /tmp/job.txt --company Acme --letter /tmp/letter.txt
+          node scripts/grade.mjs skim /tmp/resume.json
+          node scripts/grade.mjs stories /tmp/resume.json
+          echo '[]' > /tmp/listings.json && node scripts/grade.mjs fits /tmp/resume.json --listings /tmp/listings.json
+          node scripts/grade.mjs answer /tmp/letter.txt --theme impact

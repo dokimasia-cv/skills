@@ -4,13 +4,13 @@
     "name": "Dokimasia"
   },
   "metadata": {
-    "description": "Claude Code skills for reviewing, tailoring and rewriting resumes with the Dokimasia rules."
+    "description": "Claude Code skills for resumes, cover letters, job matching and behavioral prep with the Dokimasia rules."
   },
   "plugins": [
     {
       "name": "dokimasia",
       "source": "./",
-      "description": "Review, tailor and rewrite JSON Resumes with the Dokimasia grading rules."
+      "description": "Review, tailor and rewrite JSON Resumes, write cover letters, find matching jobs and prep STAR stories."
     }
   ]
 }
