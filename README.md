@@ -28,6 +28,7 @@ Then just ask: "review my resume.json for the UK", "convert resume.pdf to JSON R
 ```bash
 node scripts/grade.mjs resume.json --region uk --type cv
 node scripts/grade.mjs resume.json --json
+node scripts/grade.mjs resume.json --field general --stage student   # override the guessed field and stage
 node scripts/grade.mjs resume.json --job job.txt            # adds a match score
 node scripts/grade.mjs match   resume.json --job job.txt --company Acme
 node scripts/grade.mjs fits    resume.json --n 10           # best fits from the public listings
@@ -37,6 +38,8 @@ node scripts/grade.mjs skim    resume.json                  # the 7-second view
 node scripts/grade.mjs stories resume.json                  # STAR story ideas
 node scripts/grade.mjs answer  answer.txt --theme failure --level mid
 ```
+
+The grader guesses the field (software, design or general) and career stage, and prints both. Outside software, GitHub and projects stop counting and volunteer and leadership roles count instead; students can earn the project points through clubs and activities.
 
 A job is a text file with the posting, or a JSON Resume job file. `references/research.md` lists the studies behind the rules.
 

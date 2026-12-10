@@ -74,6 +74,13 @@ The 7-second skim: Ladders' 2018 eye-tracking study found recruiters spend about
 - Found: Self-reported programming skills were quantitatively important predictors of recruiter interest. Women with prior experience in a language were 11.07% less likely than men to list it; recruiters were 6.47% less likely to contact a woman with comparable qualifications.
 - For the grader: supports rewarding listed hard skills backed by evidence; caution against penalising long skill lists. Rules: `skills-listed`, `skill-count`
 
+## Baert et al. 2021: Work Hard or Play Hard? Degree Class, Student Leadership and Employment Opportunities
+
+- Oxford Bulletin of Economics and Statistics, 83, 1024-1047. https://doi.org/10.1111/obes.12424
+- Who: 2,800 fictitious applications from new university graduates to real openings in Belgium
+- Found: Listing a student leadership role raised the chance of a job interview by about 7%, about the same as a strong degree class.
+- For the grader: supports crediting student leadership: about 7% more interview invitations in a 2,800-application correspondence study. Rules: `identity`
+
 ## Raghavan et al. 2020: Mitigating bias in algorithmic hiring: evaluating claims and practices
 
 - Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency (FAT*), 469-481. https://doi.org/10.1145/3351095.3372828
@@ -157,6 +164,13 @@ The 7-second skim: Ladders' 2018 eye-tracking study found recruiters spend about
 - Who: US entry-level openings, 2,106 applications to 1,053 jobs; GPA, gender and major varied
 - Found: Higher GPA did not raise men's callbacks; women got the most callbacks at a moderate GPA, not a high one.
 - For the grader: supports keeping GPA a small factor; no large bonus for a high GPA. Rules: `gpa`
+
+## Baert et al. 2018: Does it pay to care? Volunteering and employment opportunities
+
+- Journal of Population Economics. https://doi.org/10.1007/s00148-017-0682-8
+- Who: Fictitious applications sent to real job openings in Belgium
+- Found: Applicants who listed volunteer work were 46.7% more likely to get a positive reply than those who did not.
+- For the grader: supports crediting a volunteer role: volunteers 46.7% more likely to get a positive callback. Rules: `identity`
 
 ## Baert 2017: Facebook profile picture appearance affects recruiters’ first hiring decisions
 
@@ -324,7 +338,7 @@ The 7-second skim: Ladders' 2018 eye-tracking study found recruiters spend about
 - Applied Psychology 56(2) 319-343. https://doi.org/10.1111/j.1464-0597.2007.00288.x
 - Who: Experienced recruiters rating real resumes of recent or soon graduates
 - Found: Perceived academic qualifications, work experience and extracurricular activities interacted to predict perceived employability.
-- For the grader: supports weighting experience, education and activities together. Rules: `no-work`, `gpa`
+- For the grader: supports weighting experience, education and activities together. Rules: `no-work`, `gpa`, `identity`
 
 ## Correll et al. 2007: Getting a Job: Is There a Motherhood Penalty?
 
@@ -346,6 +360,13 @@ The 7-second skim: Ladders' 2018 eye-tracking study found recruiters spend about
 - Who: Undergraduates rating texts
 - Found: Increasing text complexity lowered judged intelligence of the author, mediated by processing fluency; hard-to-read fonts had the same effect.
 - For the grader: supports penalising needless long words and hard-to-read formatting. Rules: `reading-level`, `filler`, `odd-chars`
+
+## Kuhn et al. 2005: Leadership Skills and Wages
+
+- Journal of Labor Economics, 23(3), 395-436. https://doi.org/10.1086/430282
+- Who: US men followed from high school into work, from three national surveys
+- Found: Men who held leadership roles in high school, such as team captain or club president, earned more as adults, even after accounting for cognitive skills.
+- For the grader: supports crediting high-school leadership roles: leaders earn more as adults, net of cognitive skills. Rules: `identity`
 
 ## Higgins et al. 2004: The Effect of Applicant Influence Tactics on Recruiter Perceptions of Fit and Hiring Recommendations: A Field Study.
 

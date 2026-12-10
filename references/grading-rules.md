@@ -122,3 +122,16 @@ Bases: ATS 100, professionalism 60, personality 40, hirability 40, LARP 0 (lower
 - `changer`: Career changer
 - `founder`: Founder / self-employed
 - `experienced`: Experienced (8+ years)
+
+## Fields
+
+The grader guesses the field from the headline and job titles; `--field` overrides it. A field only turns software-only wins off (they stay listed at 0) and stretches each score so 100 is still reachable. Software is the grader unchanged.
+
+- `software`: profiles that count: github, linkedin, gitlab (up to 2).
+- `design`: profiles that count: github, linkedin, gitlab, behance, dribbble (up to 2). Off: `project-no-tech`.
+- `general`: profiles that count: linkedin (up to 1). Off: `website`, `email-matches-site`, `projects`, `links`, `live-links`, `tutorial-clone`, `project-no-tech`.
+- In `general`, a volunteer role with its organization (`volunteer-role`, +5) and a leadership role in a title or bullet (`leadership-role`, +5) take the place of projects and links.
+
+## Student route
+
+Students and new grads in `software` and `design`: up to 3 volunteer, club or activity roles (+5 each) and a leadership role (+5) are a second route to the projects-and-links points (`student-roles`). The better route counts, so it never lowers a score. Informal work with no employer (babysitting, lawn care) counts as work.
